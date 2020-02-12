@@ -1,3 +1,5 @@
+# User Stories
+
 |Requests|Status|User profile|Searching|Accepting|Offline behavior|Location|Payment|
 |--------|------|------------|---------|---------|----------------|--------|-------|
 |[US 01.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010101)|[US 02.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-020101)|[US 03.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-030101)|[US 04.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-040101)|[US 05.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-050101)|[US 06.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-060101)|[US 07.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-070101)|[US 08.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-080101)|
