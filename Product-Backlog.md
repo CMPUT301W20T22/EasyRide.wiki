@@ -55,7 +55,7 @@
 
 
 
-# US 01.01.01
+# US 01.02.01
 As a rider, I want to request rides between two locations.
 ## Role
 rider
@@ -66,3 +66,16 @@ rt
 ## Risk level
 low, medium, high
 ## Size
+
+# US 01.01.01
+As a rider, I want to request rides between two locations.
+* **Role** 
+>
+* **Goal** 
+>
+* **Rationale** 
+>
+* **Estimated Size** 
+>
+* **Risk level** 
+>
