@@ -1,6 +1,5 @@
 |Requests|Status|User profile|Searching|Accepting|Offline behavior|Location|Payment|
 |--------|------|------------|---------|---------|----------------|--------|-------|
-
 |[US 01.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010101)<br/>
 [US 01.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010201)<br/>
 [US 01.03.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010301)<br/>
