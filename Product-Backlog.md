@@ -11,25 +11,18 @@
 [US 01.08.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010801)<br/>
 [US 01.10.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-011001)<br/>
 [US 01.11.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-011101)<br/>
-
 |[US 02.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-020101)<br/>
-
 |[US 03.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-030101)<br/>
 [US 03.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-030201)<br/>
 [US 03.03.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-030301)<br/>
-
 |[US 04.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-040101)<br/>
-
 |[US 05.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-050101)<br/>
 [US 05.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-050201)<br/>
 [US 05.03.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-050301)<br/>
-
 |[US 06.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-060101)<br/>
 [US 06.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-060201)<br/>
-
 |[US 07.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-070101)<br/>
 [US 07.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-070201)<br/>
-
 |[US 08.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-080101)<br/>
 [US 08.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-080201)<br/>|
 
