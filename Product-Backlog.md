@@ -1,9 +1,9 @@
 ## Requests<br/>
 [US 01.01.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010101)<br/>
-US 01.02.01<br/>
-US 01.03.01<br/>
-US 01.04.01<br/>
-US 01.05.01<br/>
+[US 01.02.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010201)<br/>
+[US 01.03.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010301)<br/>
+[US 01.04.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010401)<br/>
+[US 01.05.01](https://github.com/CMPUT301W20T22/EasyRide/wiki/Product-Backlog#us-010501)<br/>
 US 01.06.01<br/>
 US 01.07.01<br/>
 US 01.08.01<br/>
