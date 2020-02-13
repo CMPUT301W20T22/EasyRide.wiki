@@ -20,11 +20,11 @@ As a rider, I want to request rides between two locations.
 * **Goal** 
 >To request rides between two locations
 * **Rationale** 
->
+>So that I can get a ride from one place to another.
 * **Estimated Size** 
->
+>8
 * **Risk level** 
->
+>High
 
 # US 01.02.01
 As a rider, I want to see current request I have open.
@@ -35,9 +35,9 @@ As a rider, I want to see current request I have open.
 * **Rationale** 
 >So that the rider can ensure the request is accurate and open. 
 * **Estimated Size** 
->Not very long
+>2
 * **Risk level** 
->Low
+>Medium
 
 # US 01.03.01
 As a rider, I want to be notified if my request is accepted.
@@ -48,7 +48,7 @@ As a rider, I want to be notified if my request is accepted.
 * **Rationale** 
 >So that rider will know a driver will be picking me up
 * **Estimated Size** 
->Not very long
+>2
 * **Risk level** 
 >Low
 
@@ -60,10 +60,10 @@ As a rider, I want to cancel requests.
 >To cancel requests
 * **Rationale** 
 >So that rider can back out of having a driver pick him up, if another option has been found.
-* **Estimated Size** 
->Not very long
+* **Estimated Size**
+>2
 * **Risk level** 
->Low
+>Medium
 
 # US 01.05.01
 As a rider, I want to be able to phone or email the driver who accepted a request.
@@ -74,7 +74,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 * **Rationale** 
 >So that rider will be able to communicate with driver if rider have any special instructions or confirm driver will be on schedule.
 * **Estimated Size** 
->Not very long
+>2
 * **Risk level** 
 >Low
 
@@ -87,7 +87,7 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 * **Rationale** 
 >Need to present a rider with a fair fare estimate, with option of tipping the driver additional funds should the rider wish to
 * **Estimated Size** 
->medium-high, we need to learn how to use maps and parse through map data. And come up with fare estimate based on time and distance estimate.
+>5, we need to learn how to use maps and parse through map data. And come up with fare estimate based on time and distance estimate.
 * **Risk level** 
 >medium
 
@@ -98,11 +98,11 @@ As a rider, I want to confirm the completion of a request and enable payment.
 * **Goal** 
 >To confirm the completion of a request and enable payment
 * **Rationale** 
->Rider needs to be able to confirm/verify that his/her ride has concluded and be presented with payment options.
+>So that ride requests can be accepted and the rider can pay for it.
 * **Estimated Size** 
->
+>5
 * **Risk level** 
->
+>High
 
 # US 01.08.01
 As a rider, I want to cancel a ride before the driver picks me up.
@@ -111,11 +111,11 @@ As a rider, I want to cancel a ride before the driver picks me up.
 * **Goal** 
 >To cancel a ride before the driver picks him up
 * **Rationale** 
->
+>So that the rider can easily communicate with the driver in the event the ride is no longer required.
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>Low
 
 
 # US 01.10.01
@@ -125,11 +125,11 @@ As a rider, I want to see the driver's profile and ratings.
 * **Goal** 
 >To see the driver's profile and ratings
 * **Rationale** 
->
+>So that I can ensure they are a reputable driver I can trust.
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>Low
 
 
 # US 01.11.01
@@ -139,11 +139,11 @@ As a rider, I want to rate a driver for his/her service thumbs up or thumbs down
 * **Goal** 
 >To rate a driver for his/her service thumbs up or thumbs down
 * **Rationale** 
->
+>So that I can provide feedback on a specific driver I associate with.
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>Low
 
 
 # US 02.01.01
@@ -169,7 +169,7 @@ As a user, I want a profile with a unique username and my contact information.
 * **Rationale** 
 >So that Rider/Driver can distinguish themselves from other profiles and be reached by other users they will be interacting with.
 * **Estimated Size** 
->Not very long.
+>2
 * **Risk level** 
 >Medium
 
@@ -194,11 +194,11 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 * **Goal** 
 >To retrieve and show its contact information when a username is presented for a thing
 * **Rationale** 
->
+>So that I can check to see who they are and be able to contact them should I have to.
 * **Estimated Size** 
->
+>3
 * **Risk level** 
->
+>Medium
 
 
 # US 04.01.01
@@ -210,9 +210,9 @@ As a driver, I want to browse and search for open requests by geo-location.
 * **Rationale** 
 >So that the driver can select pickup location closest to its location
 * **Estimated Size** 
->4
+>5
 * **Risk level** 
->Low
+>High
 
 # US 05.01.01
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
@@ -223,9 +223,9 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 * **Rationale** 
 >So that driver can select convenient request and payment method
 * **Estimated Size** 
->4
+>8
 * **Risk level** 
->Medium
+>High
 
 # US 05.02.01
 As a driver, I want to view the current active request.
@@ -252,7 +252,7 @@ As a driver, I want to be notified if my ride offer was accepted.
 * **Estimated Size** 
 >2
 * **Risk level** 
->low
+>medium
 
 
 # US 06.01.01
@@ -264,7 +264,7 @@ As an driver, I want to see requests that I already accepted while offline.
 * **Rationale** 
 >So that driver still have access to all the future rides when offline
 * **Estimated Size** 
->e
+>2
 * **Risk level** 
 >low
 
@@ -276,11 +276,11 @@ As a rider, I want to see the current request, even if I am offline.
 * **Goal** 
 >To see the current request, even if rider am offline
 * **Rationale** 
->As a rider, he want to see the request list in offline mode
+>So that I can check the request should I not have internet access.
 * **Estimated Size** 
 >2
 * **Risk level** 
->medium
+>Low
 
 
 # US 07.01.01
@@ -290,9 +290,9 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 * **Goal** 
 >To specify a start and end geo locations on a map for a request
 * **Rationale** 
-> As a rider, he can select the pickup and destination location on the map for each request made
+> So that I can visually confirm the geo locations are correct.
 * **Estimated Size** 
->3
+>5
 * **Risk level** 
 >medium
 
@@ -304,7 +304,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 * **Goal** 
 >To view start and end geo-locations on a map for a request.
 * **Rationale** 
->As a driver, he need to be able to see the available requests and its info (where to pickup, where to go, rider who request,etc)
+>So that I can visually confirm where the rider wants to go is correct.
 * **Estimated Size** 
 >2
 * **Risk level** 
@@ -318,11 +318,11 @@ As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay th
 * **Goal** 
 >To generate a QR-Bucks QR Code for his driver to scan to pay him
 * **Rationale** 
->As a rider, he want to generate a QR-Bucks QR Code for the ride so the driver can scan the QR Code and have their payment.
+>So that I can easily compensate them for their ride.
 * **Estimated Size** 
->2
+>3
 * **Risk level** 
->low
+>High
 
 # US 08.02.01
 As a driver I want to scan my rider's QR-Bucks to get paid!
@@ -331,8 +331,8 @@ As a driver I want to scan my rider's QR-Bucks to get paid!
 * **Goal** 
 >To scan his rider's QR-Bucks to get paid
 * **Rationale** 
->As a driver, he wants to be able to scan the QR Code to get paid
+>So that I can easily get paid for my service.
 * **Estimated Size** 
->1
+>2
 * **Risk level** 
->low
+>High
