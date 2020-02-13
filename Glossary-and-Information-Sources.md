@@ -1,0 +1,34 @@
+# Glossary
+
+- _[user](#user)_ - the object which stores all the identification, location, and financial information of a customer or a driver
+- _[costumer](#costumer)_ - the user who can send a ride request in the EasyRide
+- _[driver](#driver)_ - the user with a car who can offer a ride service to a customer
+- _[QR-Bucks](#QR-Bucks)_ - the QR code generated for money transfer between users after offering/receiving a ride fictional money (this money does not exist and is fictional money)
+- _[map](#map)_ - the map of the city
+
+
+# Similar Products
+- _[Uber](https://www.uber.com/)_ The most famous ride-sharing company
+- _[Lyft](https://www.lyft.com/)_
+- _[Gett](https://gett.com/)_
+- _[Curb](https://gocurb.com/)_
+- _[Wingz](https://www.wingz.me/)_
+- _[Facedrive](https://www.facedrive.com/)_
+- _[Popride](https://www.poparide.com/)_ Long-distance ride-sharing
+- _[Kangaride](https://www.kangaride.com/)_ Long-distance ride-sharing
+
+# License
+Copyright 2020 CMPUT301W20T22
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
