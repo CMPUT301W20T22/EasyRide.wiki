@@ -91,41 +91,25 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 * **Risk level** 
 >medium
 
-
-
-# US 00.00.00
-
+# US 01.07.01
+As a rider, I want to confirm the completion of a request and enable payment.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To confirm the completion of a request and enable payment
 * **Rationale** 
->
+>Rider needs to be able to confirm/verify that his/her ride has concluded and be presented with payment options.
 * **Estimated Size** 
 >
 * **Risk level** 
 >
 
-# US 00.00.00
-
+# US 01.08.01
+As a rider, I want to cancel a ride before the driver picks me up.
 * **Role** 
->
+>Rider
 * **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
+>To cancel a ride before the driver picks him up
 * **Rationale** 
 >
 * **Estimated Size** 
@@ -134,12 +118,12 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 >
 
 
-# US 00.00.00
-
+# US 01.10.01
+As a rider, I want to see the driver's profile and ratings.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To see the driver's profile and ratings
 * **Rationale** 
 >
 * **Estimated Size** 
@@ -148,12 +132,12 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 >
 
 
-# US 00.00.00
-
+# US 01.11.01
+As a rider, I want to rate a driver for his/her service thumbs up or thumbs down.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To rate a driver for his/her service thumbs up or thumbs down
 * **Rationale** 
 >
 * **Estimated Size** 
@@ -162,12 +146,53 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 >
 
 
-# US 00.00.00
-
+# US 02.01.01
+As a rider or driver, I want to see the status of a request that I am involved in
 * **Role** 
->
+>Rider/Driver
 * **Goal** 
->
+>To see the status of a request that Rider/Driver involved in
+* **Rationale** 
+>So that Rider/Driver can keep up to date on whether or not they must follow through with their request/commitment.
+* **Estimated Size** 
+>5
+* **Risk level** 
+>High
+
+
+# US 03.01.01
+As a user, I want a profile with a unique username and my contact information.
+* **Role** 
+>Rider/Driver
+* **Goal** 
+>A profile with a unique username and my contact information
+* **Rationale** 
+>So that Rider/Driver can distinguish themselves from other profiles and be reached by other users they will be interacting with.
+* **Estimated Size** 
+>Not very long.
+* **Risk level** 
+>Medium
+
+# US 03.02.01
+As a user, I want to edit the contact information in my profile.
+* **Role** 
+>Rider/Driver
+* **Goal** 
+>To edit the contact information in their profile
+* **Rationale** 
+>So that changes in Rider/Driver contact information is accessible to Driver/Rider
+* **Estimated Size** 
+>4
+* **Risk level** 
+>medium
+
+
+# US 03.03.01
+As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.
+* **Role** 
+>Rider/Driver
+* **Goal** 
+>To retrieve and show its contact information when a username is presented for a thing
 * **Rationale** 
 >
 * **Estimated Size** 
@@ -176,226 +201,138 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 >
 
 
-# US 00.00.00
-
+# US 04.01.01
+As a driver, I want to browse and search for open requests by geo-location.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To browse and search for open requests by geo-location
 * **Rationale** 
->
+>So that the driver can select pickup location closest to its location
 * **Estimated Size** 
->
+>4
 * **Risk level** 
->
+>Low
 
-
-# US 00.00.00
-
+# US 05.01.01
+As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To accept a request I agree with and accept that offered payment upon completion
 * **Rationale** 
->
+>So that driver can select convenient request and payment method
 * **Estimated Size** 
->
+>4
 * **Risk level** 
->
+>Medium
 
-
-# US 00.00.00
-
+# US 05.02.01
+As a driver, I want to view the current active request.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To view the current active request
 * **Rationale** 
->
+>So that driver can keep track of the rides
 * **Estimated Size** 
->
+>5
 * **Risk level** 
->
+>medium
 
 
-# US 00.00.00
-
+# US 05.03.01
+As a driver, I want to be notified if my ride offer was accepted.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To be notified if his ride offer was accepted.
 * **Rationale** 
->
+>So that driver know what offer was accepted and prepare for the ride
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>low
 
 
-# US 00.00.00
-
+# US 06.01.01
+As an driver, I want to see requests that I already accepted while offline.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To see requests that he already accepted while offline
 * **Rationale** 
->
+>So that driver still have access to all the future rides when offline
 * **Estimated Size** 
->
+>e
 * **Risk level** 
->
+>low
 
 
-# US 00.00.00
-
+# US 06.02.01
+As a rider, I want to see the current request, even if I am offline.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To see the current request, even if rider am offline
 * **Rationale** 
->
+>As a rider, he want to see the request list in offline mode
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>medium
 
 
-# US 00.00.00
-
+# US 07.01.01
+As a rider, I want to specify a start and end geo locations on a map for a request.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To specify a start and end geo locations on a map for a request
 * **Rationale** 
->
+> As a rider, he can select the pickup and destination location on the map for each request made
 * **Estimated Size** 
->
+>3
 * **Risk level** 
->
+>medium
 
 
-# US 00.00.00
-
+# US 07.02.01
+As a driver, I want to view start and end geo locations on a map for a request.
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To view start and end geo-locations on a map for a request.
 * **Rationale** 
->
+>As a driver, he need to be able to see the available requests and its info (where to pickup, where to go, rider who request,etc)
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>low
 
 
-# US 00.00.00
-
+# US 08.01.01
+As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay them.
 * **Role** 
->
+>Rider
 * **Goal** 
->
+>To generate a QR-Bucks QR Code for his driver to scan to pay him
 * **Rationale** 
->
+>As a rider, he want to generate a QR-Bucks QR Code for the ride so the driver can scan the QR Code and have their payment.
 * **Estimated Size** 
->
+>2
 * **Risk level** 
->
+>low
 
-
-# US 00.00.00
-
+# US 08.02.01
+As a driver I want to scan my rider's QR-Bucks to get paid!
 * **Role** 
->
+>Driver
 * **Goal** 
->
+>To scan his rider's QR-Bucks to get paid
 * **Rationale** 
->
+>As a driver, he wants to be able to scan the QR Code to get paid
 * **Estimated Size** 
->
+>1
 * **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
-
-# US 00.00.00
-
-* **Role** 
->
-* **Goal** 
->
-* **Rationale** 
->
-* **Estimated Size** 
->
-* **Risk level** 
->
-
+>low
