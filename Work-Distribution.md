@@ -19,6 +19,6 @@
 * UML, and Object-oriented Analysis
 * Glossary and Information Sources
 
-**Jaysinh**<br/>Worked on
+**Jaysinh**
 * Worked on product backlog
 * Worked on User Interface Mockups and Storyboard Sequences
