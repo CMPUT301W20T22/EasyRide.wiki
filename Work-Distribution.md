@@ -12,5 +12,5 @@
 * Worked on user stories and UML.
 
 **Joy**
-* Worked on product backlog
-* Made contribution to User Interface Mockups and Storyboard Sequences
+* Worked on product backlog.
+* Made contribution to User Interface Mockups and Storyboard Sequences.
