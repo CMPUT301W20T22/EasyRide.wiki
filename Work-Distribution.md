@@ -14,3 +14,7 @@
 **Joy**
 * Worked on product backlog.
 * Made contribution to User Interface Mockups and Storyboard Sequences.
+
+**Ehsan**<br/>Worked on 
+* UML, and Object-oriented Analysis
+* Glossary and Information Sources
