@@ -2,3 +2,7 @@
 * Created log-in and rider UI interface mock-up in Fluid UI.
 * Created and uploaded all scenario sequences for the storyboard.
 * Wrote and edited some user stories in product backlog.
+
+**Sang**
+* Created driver UI mock-up in Fluid UI.
+* Make some contribution to the user stories in the product backlog.
