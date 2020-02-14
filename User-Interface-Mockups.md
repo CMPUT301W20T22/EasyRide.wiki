@@ -1,3 +1,3 @@
 
 
-<img src="https://github.com/CMPUT301W20T22/EasyRide/blob/master/UI%20Mockups%20(1).png" height="1500" width="3500">
+<img src="https://github.com/CMPUT301W20T22/EasyRide/blob/master/UI%20Mockups%20(1).png" height="500" width="3500">
