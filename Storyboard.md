@@ -1,2 +1,2 @@
 #Mockup screens
-<img src="https://github.com/CMPUT301W20T22/EasyRide/blob/master/UI%20Storyboard%20(1).png" height="800" width="1200">
+<img src="https://github.com/CMPUT301W20T22/EasyRide/blob/master/UI%20Storyboard%20(2).png" height="800" width="1200">
