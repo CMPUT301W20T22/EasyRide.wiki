@@ -1,4 +1,4 @@
-## Project Part 2  Preparation
+## Project Part 2 - Preparation
 **Christian**
 * Created log-in and rider UI interface mock-up in Fluid UI.
 * Created and uploaded all scenario sequences for the storyboard.
