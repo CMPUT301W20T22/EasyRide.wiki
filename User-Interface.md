@@ -1,2 +1,2 @@
 #Mockup screens
-<img src="UI Mockups.png" height="800" width="1000">
+<img src="UI Mockups.png" height="400" width="600">
