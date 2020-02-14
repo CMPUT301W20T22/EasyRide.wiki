@@ -8,4 +8,4 @@
 * Make some contribution to the user stories in the product backlog.
 
 **Kyle**
-*Worked on user stories and UML*
+*Worked on user stories and UML
