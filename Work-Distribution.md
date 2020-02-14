@@ -6,7 +6,7 @@
 
 **Sang**
 * Created driver UI mock-up in Fluid UI.
-* Make some contribution to the user stories in the product backlog.
+* Made some contribution to the user stories in the product backlog.
 
 **Kyle**
 * Worked on user stories and UML.
