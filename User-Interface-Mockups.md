@@ -4,4 +4,4 @@
 
 <img src="https://github.com/CMPUT301W20T22/EasyRide/blob/master/storyboard/3.JPG">
 
-<https://github.com/CMPUT301W20T22/EasyRide/blob/master/storyboard/4.JPG">
+<img src= "https://github.com/CMPUT301W20T22/EasyRide/blob/master/storyboard/4.JPG">
