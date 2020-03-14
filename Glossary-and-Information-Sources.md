@@ -5,6 +5,10 @@
 - _[driver](#driver)_ - the user with a car who can offer a ride service to a customer
 - _[QR-Bucks](#QR-Bucks)_ - the QR code generated for money transfer between users after offering/receiving a ride fictional money (this money does not exist and is fictional money)
 - _[map](#map)_ - the map of the city
+- _[rider](#rider)_ - the user who can post ride requests in EasyRide. Same as a customer.
+- _[active-ride](#Active Ride)_ - A ride that has been accepted by a driver or posted by a rider that has not yet been completed.
+- _[accepted ride](#accepted ride)_ - 
+
 
 
 # Similar Products
