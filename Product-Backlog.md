@@ -101,7 +101,7 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 * **Risk level** 
 >medium
 * **Current State** 
->No estimate yet given.
+>A fair fare is given. No ability to tip extra, however.
 
 # US 01.07.01
 As a rider, I want to confirm the completion of a request and enable payment.
