@@ -26,10 +26,10 @@ As a rider, I want to request rides between two locations.
 * **Risk level** 
 >High
 * **Current State** 
->Map can detect From and To locations, just needs to be added to database and displayed.
+>Rider can add ride request between two locations.
 
 # US 01.02.01
-As a rider, I want to see current request I have open.
+As a rider, I want to see current requests I have open.
 * **Role** 
 >Rider
 * **Goal** 
@@ -41,7 +41,7 @@ As a rider, I want to see current request I have open.
 * **Risk level** 
 >Medium
 * **Current State** 
->Not yet able to add request to Rider home page.
+>Rider can see current open requests.
 
 # US 01.03.01
 As a rider, I want to be notified if my request is accepted.
@@ -71,7 +71,7 @@ As a rider, I want to cancel requests.
 * **Risk level** 
 >Medium
 * **Current State** 
->Not yet able to delete ride requests.
+>Rider can cancel open ride requests.
 
 # US 01.05.01
 As a rider, I want to be able to phone or email the driver who accepted a request.
@@ -116,7 +116,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 * **Risk level** 
 >High
 * **Current State** 
->Rides need to be hooked up to database.
+>Not yet able to enable payment.
 
 # US 01.08.01
 As a rider, I want to cancel a ride before the driver picks me up.
@@ -131,7 +131,7 @@ As a rider, I want to cancel a ride before the driver picks me up.
 * **Risk level** 
 >Low
 * **Current State** 
->Need to hook ride up to database to be able to delete.
+>Riders can cancel rides.
 
 
 # US 01.10.01
@@ -195,7 +195,7 @@ As a user, I want a profile with a unique username and my contact information.
 * **Risk level** 
 >Medium
 * **Current State** 
->Profile needs to be hooked up to database, and displayed over UI.
+>Profile needs to be hooked up to database, and displayed through UI.
 
 
 # US 03.02.01
@@ -243,7 +243,7 @@ As a driver, I want to browse and search for open requests by geo-location.
 * **Risk level** 
 >High
 * **Current State** 
->Implemented and working.
+>Can browse and search for requests.
 
 
 # US 05.01.01
@@ -274,7 +274,7 @@ As a driver, I want to view the current active request.
 * **Risk level** 
 >medium
 * **Current State** 
->Just need to hook up ride requests from database to Driver home page.
+>Drivers can view active ride requests.
 
 # US 05.03.01
 As a driver, I want to be notified if my ride offer was accepted.
@@ -336,7 +336,7 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 * **Risk level** 
 >medium
 * **Current State** 
->Able to search for locations using a map.
+>Rider able to search for locations using a map.
 
 
 # US 07.02.01
@@ -352,7 +352,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 * **Risk level** 
 >low
 * **Current State** 
->
+>Maps are set up, just not yet hooked up to driver views.
 
 
 # US 08.01.01
