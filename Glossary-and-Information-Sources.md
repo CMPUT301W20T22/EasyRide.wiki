@@ -7,7 +7,9 @@
 - _[map](#map)_ - the map of the city
 - _[rider](#rider)_ - the user who can post ride requests in EasyRide. Same as a customer.
 - Active Ride - A ride that has been accepted by a driver or posted by a rider that has not yet been completed.
-- Accepted Ride - 
+- Accepted Ride - A ride request that a driver has said they will complete themselves.
+- Completed Ride - A ride request where the rider has reached their destination.
+- Rating - An average score for each driver that is an aggregate of all the scores for that driver given by the riders that they drive to a location. 
 
 
 
