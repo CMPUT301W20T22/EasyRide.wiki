@@ -24,7 +24,7 @@
 * Worked on User Interface Mockups and Storyboard Sequences
 
 
-## Project Part 3 - Preparation
+## Project Part 3 - Halfway Checkpoint
 **Christian**
 * Updated github wiki
 * Worked on UI
@@ -50,7 +50,7 @@
 * Made contribution to the user stories in the product backlog.
 
 
-## Project Part 4 - Preparation
+## Project Part 4 - Final Checkpoint
 **Christian**
 * Worked on UI and documentation
 * Made some contribution to the user stories in the product backlog.
