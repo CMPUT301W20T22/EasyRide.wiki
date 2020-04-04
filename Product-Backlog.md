@@ -26,7 +26,7 @@ As a rider, I want to request rides between two locations.
 * **Risk level** 
 >High
 * **Current State** 
->[Completed] Rider can add ride request between two locations.
+>[Completed]
 
 # US 01.02.01
 As a rider, I want to see current requests I have open.
@@ -41,7 +41,7 @@ As a rider, I want to see current requests I have open.
 * **Risk level** 
 >Medium
 * **Current State** 
->[Completed] Rider can see current open requests.
+>[Completed]
 
 # US 01.03.01
 As a rider, I want to be notified if my request is accepted.
@@ -56,7 +56,7 @@ As a rider, I want to be notified if my request is accepted.
 * **Risk level** 
 >Low
 * **Current State** 
->[In Progress] No notification given yet.
+>[Completed]
 
 # US 01.04.01
 As a rider, I want to cancel requests.
@@ -71,7 +71,7 @@ As a rider, I want to cancel requests.
 * **Risk level** 
 >Medium
 * **Current State** 
->[Completed] Rider can cancel open ride requests.
+>[Completed]
 
 # US 01.05.01
 As a rider, I want to be able to phone or email the driver who accepted a request.
@@ -86,7 +86,7 @@ As a rider, I want to be able to phone or email the driver who accepted a reques
 * **Risk level** 
 >Low
 * **Current State** 
->[In progress] Not yet able to view user contact information.
+>[Completed]
 
 # US 01.06.01
 As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more.
@@ -101,7 +101,7 @@ As a rider, I want an estimate of a fair fare to offer to drivers and I should b
 * **Risk level** 
 >medium
 * **Current State** 
->[Near completion] A fair fare is given. No ability to tip extra, however.
+>[Completed]
 
 # US 01.07.01
 As a rider, I want to confirm the completion of a request and enable payment.
@@ -116,7 +116,7 @@ As a rider, I want to confirm the completion of a request and enable payment.
 * **Risk level** 
 >High
 * **Current State** 
->[In progress] Not yet able to enable payment.
+>[Completed]
 
 # US 01.08.01
 As a rider, I want to cancel a ride before the driver picks me up.
@@ -131,7 +131,7 @@ As a rider, I want to cancel a ride before the driver picks me up.
 * **Risk level** 
 >Low
 * **Current State** 
->[Completed] Riders can cancel rides.
+>[Completed]
 
 
 # US 01.10.01
@@ -147,7 +147,7 @@ As a rider, I want to see the driver's profile and ratings.
 * **Risk level** 
 >Low
 * **Current State** 
->[In progress] Need to hook up profiles to database.
+>[Completed]
 
 
 # US 01.11.01
@@ -163,7 +163,7 @@ As a rider, I want to rate a driver for his/her service thumbs up or thumbs down
 * **Risk level** 
 >Low
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 02.01.01
@@ -179,7 +179,7 @@ As a rider or driver, I want to see the status of a request that I am involved i
 * **Risk level** 
 >High
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 03.01.01
@@ -195,7 +195,7 @@ As a user, I want a profile with a unique username and my contact information.
 * **Risk level** 
 >Medium
 * **Current State** 
->[In progress] Profile needs to be hooked up to database, and displayed through UI.
+>[Completed]
 
 
 # US 03.02.01
@@ -211,7 +211,7 @@ As a user, I want to edit the contact information in my profile.
 * **Risk level** 
 >medium
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 03.03.01
@@ -227,7 +227,7 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 * **Risk level** 
 >Medium
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 04.01.01
@@ -243,7 +243,7 @@ As a driver, I want to browse and search for open requests by geo-location.
 * **Risk level** 
 >High
 * **Current State** 
->[Completed] Can browse and search for requests.
+>[Completed]
 
 
 # US 05.01.01
@@ -259,7 +259,7 @@ As a driver,  I want to accept a request I agree with and accept that offered pa
 * **Risk level** 
 >High
 * **Current State** 
->[In progress] Not yet implemented. 
+>[Completed]
 
 # US 05.02.01
 As a driver, I want to view the current active request.
@@ -274,7 +274,7 @@ As a driver, I want to view the current active request.
 * **Risk level** 
 >medium
 * **Current State** 
->[Completed] Drivers can view active ride requests.
+>[Completed]
 
 # US 05.03.01
 As a driver, I want to be notified if my ride offer was accepted.
@@ -289,7 +289,7 @@ As a driver, I want to be notified if my ride offer was accepted.
 * **Risk level** 
 >medium
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 06.01.01
@@ -305,7 +305,7 @@ As a driver, I want to see requests that I already accepted while offline.
 * **Risk level** 
 >low
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 # US 06.02.01
 As a rider, I want to see the current request, even if I am offline.
@@ -320,7 +320,7 @@ As a rider, I want to see the current request, even if I am offline.
 * **Risk level** 
 >Low
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 
 # US 07.01.01
@@ -336,7 +336,7 @@ As a rider, I want to specify a start and end geo locations on a map for a reque
 * **Risk level** 
 >medium
 * **Current State** 
->[Completed] Rider able to search for locations using a map.
+>[Completed]
 
 
 # US 07.02.01
@@ -352,7 +352,7 @@ As a driver, I want to view start and end geo locations on a map for a request.
 * **Risk level** 
 >low
 * **Current State** 
->[In progress] Maps are set up, just not yet hooked up to driver views.
+>[Completed]
 
 
 # US 08.01.01
@@ -368,7 +368,7 @@ As a rider I wish to generate a QR-Bucks QR Code for my driver to scan to pay th
 * **Risk level** 
 >High
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
 
 # US 08.02.01
 As a driver I want to scan my rider's QR-Bucks to get paid!
@@ -383,4 +383,4 @@ As a driver I want to scan my rider's QR-Bucks to get paid!
 * **Risk level** 
 >High
 * **Current State** 
->[In progress] Not yet implemented.
+>[Completed]
