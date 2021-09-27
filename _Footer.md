@@ -1,0 +1,1 @@
+The project's idea is to make a clone of Uber app
